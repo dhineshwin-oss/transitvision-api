@@ -1,0 +1,12 @@
+{
+  "name": "transitvision-api",
+  "version": "1.0.0",
+  "description": "Backend API for TransitVision AI - Coimbatore Urban Monitoring Dashboard",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
